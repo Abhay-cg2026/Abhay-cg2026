@@ -16,7 +16,7 @@ jobs:
       - name: Generate Snake
         uses: Platane/snk@v3
         with:
-          github_user_name: Abhaycg-2026
+          github_user_name: https://github.com/Abhay-cg2026/Abhay-cg2026.git
           outputs: |
             dist/snake.svg
             dist/snake-dark.svg?palette=github-dark
