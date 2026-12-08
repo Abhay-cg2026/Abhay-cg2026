@@ -33,8 +33,8 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Abhay-cg2026&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhay-cg2026&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most used languages" />
+  <img src="https://raw.githubusercontent.com/Abhay-cg2026/Abhay-cg2026/main/profile-summary-card-output/tokyonight/3-stats.svg" height="165" alt="GitHub statistics" />
+  <img src="https://raw.githubusercontent.com/Abhay-cg2026/Abhay-cg2026/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" height="165" alt="Most used languages" />
 </p>
 
 <p align="center">
